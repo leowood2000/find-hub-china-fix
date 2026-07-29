@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Find Hub 中国地图定位校正",
-  "version": "1.0.1",
-  "description": "在 Google Find Hub 中将中国境内的 WGS-84 设备坐标转换为 GCJ-02，使设备标记与道路底图对齐。",
+  "version": "1.0.2",
+  "description": "在 Google Find Hub 中将中国境内的 WGS-84 设备坐标转换为 GCJ-02，使设备标记和精度圈与道路底图对齐。",
   "content_scripts": [
     {
       "matches": [
